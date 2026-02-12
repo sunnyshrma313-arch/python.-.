@@ -3,19 +3,18 @@ import streamlit as st
 # Page setup
 st.set_page_config(page_title="Happy Birthday Teacher!", page_icon="🙏")
 
-# --- MUSIC SECTION ---
-st.write("🎵 **Press Play for Birthday Vibes:**")
-st.audio("https://youtu.be/QC_x6aWwSNQ?si=dSEUOE4FfaG5tXVC") 
+# --- MUSIC SECTION (YouTube Fix) ---
+st.write("🎵 **Play Birthday Background Music:**")
+# YouTube link with start time (56:00 = 3360 seconds)
+youtube_url = "https://www.youtube.com/watch?v=QC_x6aWwSNQ&t=3360s"
+st.video(youtube_url) 
 
-# --- HEADER (Balloons fixed) ---
+# --- HEADER (No numbers, No errors!) ---
 st.balloons() 
 st.title("🎂 जन्मदिनस्य शुभाशयाः")
 st.header("To Our Respected Sanskrit Teacher 🙏")
 
-# --- TEACHER IMAGE ---
-st.image("https://via.placeholder.com/700x400", caption="विद्या ददाति विनयं (Knowledge gives humility)")
-
-# --- SANSKRIT SHLOKA ---
+# --- SANSKRIT SHLOKA SECTION ---
 st.divider()
 st.subheader("A Special Shloka for You:")
 st.info("""
@@ -25,19 +24,20 @@ st.info("""
 # --- YOUR MESSAGE ---
 st.write("""
 **Respected Teacher,** You don't just teach us Sanskrit; you teach us life values. 
-On your birthday, we wish you immense health and happiness!
+On your birthday, we wish you immense health and happiness! 
+Thank you for being such an inspiration to all of us.
 """)
 
 # --- SURPRISE BUTTON ---
 if st.button('Click for Guru-Vandana'):
-    st.snow(30)
+    st.snow() 
     st.success("May your wisdom continue to guide us! ✨")
 
-# --- REASONS SECTION (Ab added hai!) ---
-with st.expander("Why you are the best teacher and my 2nd favorite teacher💎:"):
+# --- REASONS SECTION ---
+with st.expander("Why you are the best teacher AND MY 2ND FAVORITE TEACHER💎:"):
     st.write("1. You make Sanskrit so easy to understand🎀.")
     st.write("2. Your patience is like a saint's😇.")
     st.write("3. You always have the best stories😁.")
 
 st.markdown("---")
-st.caption("Developed with ❤️ and respect by your student manjot😊.")
+st.caption("Developed with ❤️ and respect by your student MANJOT 😇.")
